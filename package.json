@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/fix-windows-export.mjs",
+    "preview": "npx --yes serve out -l 4173",
     "start": "next start",
     "lint": "eslint"
   },
