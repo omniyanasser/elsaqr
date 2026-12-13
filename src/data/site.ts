@@ -9,8 +9,10 @@ export const site = {
    */
   url: "https://sabbak-elsaqr.pages.dev",
 
-  /** The name exactly as it appears on the site and in Google (no "أسطى" / company / establishment). */
+  /** The name exactly as it appears on the site (no "أسطى" / company / establishment). */
   name: "الصقر",
+  /** The name used in <title>, meta description, Open Graph and Schema so Google shows "سباك الصقر". */
+  seoName: "سباك الصقر",
   tagline: "تأسيس وتشطيب سباكة في العاشر من رمضان",
 
   city: "العاشر من رمضان",

@@ -8,7 +8,8 @@ export function plumberSchema() {
     "@context": "https://schema.org",
     "@type": "Plumber",
     "@id": absoluteUrl("/#plumber"),
-    name: site.name,
+    name: site.seoName,
+    alternateName: site.name,
     description: site.tagline,
     url: absoluteUrl("/"),
     image: absoluteUrl("/images/hero.jpg"),
@@ -28,5 +29,20 @@ export function plumberSchema() {
         itemOffered: { "@type": "Service", name: s.name, description: s.description },
       })),
     },
+  };
+}
+
+/** The website itself (schema.org/WebSite) so Google knows the site's real name. */
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": absoluteUrl("/#website"),
+    name: site.seoName,
+    alternateName: site.name,
+    url: absoluteUrl("/"),
+    inLanguage: "ar",
+    description: site.tagline,
+    publisher: { "@id": absoluteUrl("/#plumber") },
   };
 }

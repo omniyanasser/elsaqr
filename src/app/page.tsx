@@ -11,7 +11,7 @@ import { serviceAreaText, site } from "@/data/site";
 
 export const metadata: Metadata = {
   // `absolute` stops the name from being appended twice
-  title: { absolute: `سباك في العاشر من رمضان | تأسيس وتشطيب سباكة | ${site.name}` },
+  title: { absolute: `${site.seoName} في ${site.city} | تأسيس وتشطيب سباكة` },
   alternates: { canonical: "/" },
 };
 
